@@ -29,11 +29,22 @@
   },
   "work": [
     {
+      "name": "YopLabs",
+      "position": "Senior FullStack Engineer",
+      "url": "https://yoplabs.com/",
+      "startDate": "2024-10-01",
+      "endDate": null,
+      "summary": "Integration of Royal Canin Club with AWS AppConfig for multitenancy across multiple countries. Redesign of landing page, referred users with points system. AWS Textract integration with S3 and Lambda with Python to obtain invoices data. Skills: Laravel, AWS, PostgreSQL, React, Python, Git, Linux.",
+      "highlights": [
+        "Senior FullStack"
+      ]
+    },
+    {
       "name": "Kopius",
       "position": "Senior Backend Engineer",
       "url": "https://kopiustech.com/",
       "startDate": "2021-04-01",
-      "endDate": null,
+      "endDate": "2024-09-01",
       "summary": "Making decisions about the implementation of customer requirements. Development and implementation of LMS. Upgrade sites to the latest versions. Integration with API REST. Creation and customization of plugins. Skills: Totara, Moodle, AWS, Node.js, Vuej.js, PostgreSQL, MySQL, Python, Git, Linux.",
       "highlights": [
         "Senior BackEnd"
