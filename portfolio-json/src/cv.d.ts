@@ -11,6 +11,7 @@ export interface CV {
   interests: Array<Interests>
   references: Array<References>
   projects: Array<Projects>
+  personalProjects?: Array<PersonalProject>
 }
 
 interface Basics {
@@ -130,6 +131,11 @@ interface Projects {
   highlights: Highlight
   url: string
   github?: string
+}
+
+interface PersonalProject {
+  name: string
+  url: string
 }
 
 interface Interests {

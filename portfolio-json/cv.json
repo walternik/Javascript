@@ -344,43 +344,32 @@
         "IT products"
       ],
       "url": "https://www.compumundo.com.ar/"
+    }
+   ],
+  "personalProjects": [
+    {
+      "name": "Unión Industrial Florencio Varela",
+      "url": "https://uifv.org.ar/"
     },
     {
-      "name": "Black Hawk Systems",
-      "isActive": true,
-      "description": "Computer systems, control and security services, supplies and hardware",
-      "highlights": [
-        "Security systems",
-        "PHP",
-        "Hardware",
-        "Wordpress"
-      ],
+      "name": "Casfia",
+      "url": "https://casfia.com.ar/"
+    },
+    {
+      "name": "Desansiarte",
+      "url": "https://desansiarte.web.app"
+    },
+    {
+      "name": "Desasoft",
+      "url": "https://desasoft.web.app"
+    },
+    {
+      "name": "Black Hawk Systemas",
       "url": "https://www.blackhawksistemas.com.ar/"
     },
     {
-      "name": "Python labs",
-      "isActive": true,
-      "description": "Projects, functions and exercises for scientific computing with Python",
-      "highlights": [
-        "Scientific Computing",
-        "Python",
-        "Python development"
-      ],
-      "url": "https://github.com/walternik/Python",
-      "github": "https://github.com/walternik/Python"
-    },
-    {
-      "name": "Moodle plugins",
-      "isActive": true,
-      "description": "Plugins developed or adapted for Moodle or Totara frameworks",
-      "highlights": [
-        "Moodle",
-        "Custom plugins",
-        "Custom integrations",
-        "Totara"
-      ],
-      "url": "https://github.com/walternik/Moodle",
-      "github": "https://github.com/walternik/Moodle"
+      "name": "Multiplika Trust",
+      "url": "https://www.multiplikatrust.com.ar/"
     }
   ]
 }
