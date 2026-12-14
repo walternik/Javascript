@@ -348,20 +348,20 @@
    ],
   "personalProjects": [
     {
-      "name": "Unión Industrial Florencio Varela",
-      "url": "https://uifv.org.ar/"
-    },
-    {
-      "name": "Casfia",
-      "url": "https://casfia.com.ar/"
-    },
-    {
       "name": "Desansiarte",
       "url": "https://desansiarte.web.app"
     },
     {
       "name": "Desasoft",
       "url": "https://desasoft.web.app"
+    },
+    {
+      "name": "Unión Industrial Florencio Varela",
+      "url": "https://uifv.org.ar/"
+    },
+    {
+      "name": "Casfia",
+      "url": "https://casfia.com.ar/"
     },
     {
       "name": "Black Hawk Systemas",
