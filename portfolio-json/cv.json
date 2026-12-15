@@ -6,7 +6,7 @@
     "email": "walter.melnik@gmail.com",
     "phone": "+54 11 5707 6136",
     "url": "",
-    "summary": "Experienced Software Engineer with a proven track record in the information technology and services industry. Skilled in SCRUM, E-learning, Back End and Full Stack development. Also an effective team worker, problem-solving and self-learner.",
+    "summary": "Experienced Software Engineer with a proven track record in the information technology and services industry. Skilled in AI product engineering, e-learning and Full Stack development. Also an effective team worker and problem-solving.",
     "location": {
       "address": "",
       "postalCode": "C1029AAF",
@@ -122,10 +122,10 @@
       ]
     },
     {
-      "name": "Python",
+      "name": "Laravel",
       "level": "Advanced",
       "keywords": [
-        "Web development", "Backend", "Python", "Server"
+        "Web development", "Backend", "PHP framewok", "Server"
       ]
     },
     {
@@ -136,17 +136,10 @@
       ]
     },
     {
-      "name": "Laravel",
+      "name": "Python",
       "level": "Advanced",
       "keywords": [
-        "Web development", "Backend", "PHP framewok", "Server"
-      ]
-    },
-    {
-      "name": "Django",
-      "level": "Advanced",
-      "keywords": [
-        "Web development", "Backend", "Python framewok", "Server"
+        "Web development", "Backend", "Python", "Server"
       ]
     },
     {
@@ -161,6 +154,13 @@
       "level": "Advanced",
       "keywords": [
         "SQL", "Database", "Backend"
+      ]
+    },
+    {
+      "name": "AWS",
+      "level": "Advanced",
+      "keywords": [
+        "Web development", "Backend", "Server"
       ]
     },
     {
@@ -185,13 +185,6 @@
       ]
     },
     {
-      "name": "AWS",
-      "level": "Advanced",
-      "keywords": [
-        "Web development", "Backend", "Server"
-      ]
-    },
-    {
       "name": "NodeJS",
       "level": "Advanced",
       "keywords": [
@@ -200,6 +193,13 @@
     },
     {
       "name": "Git",
+      "level": "Advanced",
+      "keywords": [
+        "Version control", "Collaboration", "Source code"
+      ]
+    },
+    {
+      "name": "GitHub",
       "level": "Advanced",
       "keywords": [
         "Version control", "Collaboration", "Source code"
