@@ -136,6 +136,13 @@
       ]
     },
     {
+      "name": "WordPress",
+      "level": "Advanced",
+      "keywords": [
+        "Web development", "CMS", "Backend", "PHP framewok"
+      ]
+    },
+    {
       "name": "Python",
       "level": "Advanced",
       "keywords": [
@@ -182,6 +189,13 @@
       "level": "Master",
       "keywords": [
         "Web development", "Frontend", "Backend", "Fullstack"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Advanced",
+      "keywords": [
+        "Web development", "Frontend", "JavaScript"
       ]
     },
     {
