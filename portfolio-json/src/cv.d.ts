@@ -136,6 +136,7 @@ interface Projects {
 interface PersonalProject {
   name: string
   url: string
+  highlights?: Highlight
 }
 
 interface Interests {

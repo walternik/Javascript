@@ -380,27 +380,49 @@
   "personalProjects": [
     {
       "name": "Desansiarte",
-      "url": "https://desansiarte.web.app"
+      "url": "https://desansiarte.web.app",
+      "highlights": [
+        "React",
+        "Vite"
+      ]
     },
     {
       "name": "Desasoft",
-      "url": "https://desasoft.web.app"
+      "url": "https://desasoft.web.app",
+      "highlights": [
+        "React",
+        "Vite"
+      ]
     },
     {
-      "name": "Unión Industrial Florencio Varela",
-      "url": "https://uifv.org.ar/"
+      "name": "Unión Industrial FV",
+      "url": "https://uifv.org.ar/",
+      "highlights": [
+        "Wordpress",
+        "CSS"
+      ]
     },
     {
       "name": "Casfia",
-      "url": "https://casfia.com.ar/"
+      "url": "https://casfia.com.ar/",
+      "highlights": [
+        "Wordpress",
+        "CSS"
+      ]
     },
     {
       "name": "Black Hawk Systemas",
-      "url": "https://www.blackhawksistemas.com.ar/"
+      "url": "https://www.blackhawksistemas.com.ar/",
+      "highlights": [
+        "Wordpress"
+      ]
     },
     {
       "name": "Multiplika Trust",
-      "url": "https://www.multiplikatrust.com.ar/"
+      "url": "https://www.multiplikatrust.com.ar/",
+      "highlights": [
+        "Wordpress"
+      ]
     }
   ]
 }

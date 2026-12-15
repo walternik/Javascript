@@ -9,20 +9,31 @@ const items = personalProjects ?? []
   items.length > 0 && (
     <Section title="Personal projects">
       <ul>
-        {items.map(({ name, url }) => (
-          <li>
-            <h3>
-              <a
-                href={url}
-                target="_blank"
-                rel="noopener noreferrer"
-                title={`See the project ${name}`}
-              >
-                {name}
-              </a>
-            </h3>
-          </li>
-        ))}
+        {
+          items.map(({ name, url, highlights = [] }) => (
+            <li>
+              <div class="project-item">
+                <h3>
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`See the project ${name}`}
+                  >
+                    {name}
+                  </a>
+                </h3>
+                {highlights.length > 0 && (
+                  <footer>
+                    {highlights.map((highlight) => (
+                      <span>{highlight}</span>
+                    ))}
+                  </footer>
+                )}
+              </div>
+            </li>
+          ))
+        }
       </ul>
     </Section>
   )
@@ -49,11 +60,35 @@ const items = personalProjects ?? []
     line-height: 1;
   }
 
+  .project-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
   h3 a {
     color: #111;
   }
 
   h3 a:hover {
     text-decoration: underline;
+  }
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 0.6rem;
+    margin-top: 4px;
+  }
+
+  footer span {
+    border-radius: 6px;
+    background: #eee;
+    color: #444;
+    font-size: 0.6rem;
+    font-weight: 500;
+    padding: 0.2rem 0.6rem;
   }
 </style>
