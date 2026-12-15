@@ -229,6 +229,37 @@
   }],
   "projects": [
     {
+      "name": "Royal Canin Club",
+      "isActive": true,
+      "description": "Multitenancy loyalty and rewards platform for pet owners and nutrition",
+      "highlights": [
+        "Multitenancy",
+        "React",
+        "TypeScript",
+        "Laravel",
+        "AWS",
+        "Python",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "url": "https://app.royalcaninclub.com.mx/"
+    },
+    {
+      "name": "Club Comigo Sigma",
+      "isActive": true,
+      "description": "Sales tracking, points and rewards platform for an agro-industrial company",
+      "highlights": [
+        "React",
+        "TypeScript",
+        "Laravel",
+        "AWS",
+        "Python",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "url": "https://app.clubcomigo.com/"
+    },
+    {
       "name": "ASA Education Center",
       "isActive": true,
       "description": "Totara PHP platform for American Society of Anesthesiologists",
